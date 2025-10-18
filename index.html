@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>macOS Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop">
+        <div class="menu-bar">
+            <div class="menu-bar-left">
+                <span class="apple-logo"></span>
+                <span class="menu-item">Finder</span>
+                <span class="menu-item">File</span>
+                <span class="menu-item">Edit</span>
+                <span class="menu-item">View</span>
+                <span class="menu-item">Go</span>
+                <span class="menu-item">Window</span>
+                <span class="menu-item">Help</span>
+            </div>
+            <div class="menu-bar-right">
+                <span class="menu-item">Fri Oct 18 8:47 AM</span>
+            </div>
+        </div>
+        <div class="dock">
+            <div class="dock-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/882/882721.png" alt="Finder">
+            </div>
+            <div class="dock-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/882/882747.png" alt="Launchpad">
+            </div>
+            <div class="dock-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968260.png" alt="Chrome">
+            </div>
+        </div>
+    </div>
+    <div id="mydiv" class="window">
+        <div id="mydiv-header" class="window-header">
+            <div class="window-buttons">
+                <span class="window-button red"></span>
+                <span class="window-button yellow"></span>
+                <span class="window-button green"></span>
+            </div>
+            <div class="window-title">My Window</div>
+        </div>
+        <div class="window-body">
+            <p>This is a draggable window.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
